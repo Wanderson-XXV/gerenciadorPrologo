@@ -1,7 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/pistas/page": "app/pistas/page.js",
-  "/npcs/page": "app/npcs/page.js",
-  "/locais/page": "app/locais/page.js",
-  "/import-export/page": "app/import-export/page.js"
-}
