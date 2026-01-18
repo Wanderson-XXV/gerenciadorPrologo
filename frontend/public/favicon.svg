@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#7c3aed;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#5b21b6;stop-opacity:1"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="100" fill="url(#orbGlow)"/>
+  <circle cx="128" cy="128" r="100" fill="none" stroke="#a855f7" stroke-width="2" opacity="0.3"/>
+  <path d="M128 58 L138 88 L168 88 L144 106 L154 136 L128 118 L102 136 L112 106 L88 88 L118 88 Z" fill="none" stroke="#e9d5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <circle cx="128" cy="128" r="25" fill="none" stroke="#e9d5ff" stroke-width="2.5" opacity="0.8"/>
+  <path d="M128 78 Q148 98 128 118 Q108 98 128 78" fill="none" stroke="#e9d5ff" stroke-width="2" opacity="0.7"/>
+  <path d="M128 138 Q148 158 128 178 Q108 158 128 138" fill="none" stroke="#e9d5ff" stroke-width="2" opacity="0.7"/>
+  <path d="M78 128 Q98 148 118 128 Q98 108 78 128" fill="none" stroke="#e9d5ff" stroke-width="2" opacity="0.7"/>
+  <path d="M138 128 Q158 148 178 128 Q158 108 138 128" fill="none" stroke="#e9d5ff" stroke-width="2" opacity="0.7"/>
+  <circle cx="128" cy="128" r="6" fill="#faf5ff" opacity="0.9"/>
+</svg>
